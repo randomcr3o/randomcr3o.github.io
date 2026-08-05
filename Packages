@@ -10,7 +10,7 @@ SHA256: d119d421008e69a213912e80438a2d29322c590ad9c172d500deb9031bc82aba
 Section: Themes
 Description: iOS 27 icons for older devices.
 Author: iVintageLover
-Depiction: assest/depiction/com.ivintagelover.solidglass27rl/com.ivintagelover.solidglass27rl.xml
+Depiction: https://rancomcr3o.github.io/assest/depictions/?p=com.ivintagelover.solidglass27rl
 Name: Solid Glass 27
 
 Package: dylv.liquidass
@@ -43,3 +43,4 @@ Description: test package
 Author: randomcreo
 Depiction: assest/depiction/com.randomcreo.test/com.randomcreo.test.xml
 Name: test package
+Depiction: https://randomcr3o.github.io/assest/depictions/?p=com.randomcreo.test
