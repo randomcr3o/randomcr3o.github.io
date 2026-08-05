@@ -1,0 +1,38 @@
+<package>
+	<id>com.randomcreo.test</id>
+	<name>test package</name>
+	<version>0.1</version>
+	<compatibility>
+		<firmware>
+			<miniOS>1.0</miniOS>
+		</firmware>
+	</compatibility>
+	<shortDescription>very short description</shortDescription>
+	<descriptionlist>
+		<description>full one</description>
+		<description>second line</description>
+		<description><![CDATA[
+		cdata<br/> 
+		for me
+		]]>
+		</description>
+	</descriptionlist>
+	<screenshots>
+		<screenshot>
+			<description>steve job</description>
+			<image>stevejob.jpg</image>
+		</screenshot>		
+	</screenshots>
+	<changelog>
+		<change>second release</change>
+		<change>test</change>
+		<change>test 2</change>
+	</changelog>
+	<links>
+		<link>
+			<name>github</name>
+			<url>https://github.com/randomcreo/</url>
+			<iconclass>fa fa-github</iconclass>
+		</link>
+	</links>
+</package>

@@ -1,0 +1,21 @@
+<package>
+	<id>com.ivintagelover.solidglass27rl</id>
+	<name>Solid Glass 27</name>
+	<version>1.2</version>
+	<compatibility>
+		<firmware>
+			<miniOS>7.0</miniOS> // required since anemone requires iOS 7.0 or later (if not count snowboard)
+		</firmware>
+	</compatibility>
+	<shortDescription>iOS 27 icons for older devices</shortDescription>
+	<descriptionlist>
+		<description>Bringing iOS 27 icons for older devices! (including iOS 26 icons too)</description>
+	</descriptionlist>
+	<links>
+		<link>
+			<name>Original Github</name>
+			<url>https://github.com/iVintageLover/Solid-Glass</url>
+			<iconclass>fa fa-github</iconclass>
+		</link>
+	</links>
+</package>
