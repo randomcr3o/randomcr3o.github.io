@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Directory Index</title>
+</head>
+<body>
+    <h2>File Listing</h2>
+    <ul id="file-list">Loading...</ul>
+
+    <script>
+        const USER = 'randomcr3o';
+        const REPO = 'randomcr3o.github.io';
+        const PATH = 'debfiles';
+
+        async function loadFiles() {
+            const url = `https://api.github.com/repos/${USER}/${REPO}/contents/${PATH}`;
+            try {
+                const response = await fetch(url);
+                const files = await response.json();
+                const listElement = document.getElementById('file-list');
+                listElement.innerHTML = '';
+
+                files.forEach(file => {
+                    if (file.name !== 'index.html') {
+                        const li = document.createElement('li');
+                        const a = document.createElement('a');
+                        
+                        a.href = file.name; 
+                        a.textContent = file.name + (file.type === 'dir' ? '/' : '');
+                        
+                        li.appendChild(a);
+                        listElement.appendChild(li);
+                    }
+                });
+            } catch (error) {
+                document.getElementById('file-list').textContent = 'Error loading files.';
+                console.error(error);
+            }
+        }
+        loadFiles();
+    </script>
+</body>
+</html>
