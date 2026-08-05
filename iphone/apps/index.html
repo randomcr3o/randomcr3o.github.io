@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>iphone apps</title>
+</head>
+<body>
+    <h2>debfiles</h2>
+    <ul id="file-list">Loading...</ul>
+
+    <script>
+        const USER = 'randomcr3o';
+        const REPO = 'randomcr3o.github.io';
+        const PATH = 'iphone/apps';
+
+        async function loadFiles() {
+            const url = `https://api.github.com/repos/${USER}/${REPO}/contents/${PATH}`;
+            try {
+                const response = await fetch(url);
+                const files = await response.json();
+                const listElement = document.getElementById('file-list');
+                listElement.innerHTML = '';
+
+                files.forEach(file => {
+                    if (file.name !== 'index.html') {
+                        const li = document.createElement('li');
+                        const a = document.createElement('a');
+                        const isDir = file.type === 'dir';
+                        const name = file.name + (isDir ? '/' : '');
+
+                        a.href = name;
+                        a.textContent = name;
+
+                        li.appendChild(a);
+                        listElement.appendChild(li);
+                    }
+                });
+            } catch (error) {
+                document.getElementById('file-list').textContent = 'no bugs here, sorry';
+                console.error(error);
+            }
+        }
+        loadFiles();
+    </script>
+</body>
+</html>

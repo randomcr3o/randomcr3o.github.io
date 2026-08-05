@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Directory Index</title>
+    <title>debfiles</title>
 </head>
 <body>
     <h2>debfiles</h2>
@@ -25,10 +25,12 @@
                     if (file.name !== 'index.html') {
                         const li = document.createElement('li');
                         const a = document.createElement('a');
-                        
-                        a.href = file.name; 
-                        a.textContent = file.name + (file.type === 'dir' ? '/' : '');
-                        
+                        const isDir = file.type === 'dir';
+                        const name = file.name + (isDir ? '/' : '');
+
+                        a.href = name;
+                        a.textContent = name;
+
                         li.appendChild(a);
                         listElement.appendChild(li);
                     }
